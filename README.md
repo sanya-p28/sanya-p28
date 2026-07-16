@@ -12,4 +12,4 @@
 🌐 Recently shipped a serverless, AI-integrated fitness platform with real-time voice AI
 🔭 Interested in explainable AI, real-time systems, and accessibility-focused tech
 📫 Reach me at sanyaprabhakar5@gmail.com
-⚡ Fun fact: I'm a professional nap-taker
+
